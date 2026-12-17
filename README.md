@@ -25,7 +25,7 @@
       <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="32" height="32"/></a>
     </td>
     <td valign="middle" align="center" width="42%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs?username=eupedromiranda&show_icons=true&locale=pt-br&layout=compact" alt="eupedromiranda" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs?username=eupedromiranda&show_icons=true&locale=pt-br&layout=compact&langs_count=8&include_forks=true" alt="eupedromiranda" />
     </td>
   </tr>
 </table>
